@@ -1,0 +1,19 @@
+# 3asq (3asq.online): an arabic Madara (WordPress) site. The list and the chapters are in 3asq.lua (the list ends
+# with a 404 page, the chapters come from a POST), the info fields and the pages are here.
+name: 3asq
+baseUrl: https://3asq.online
+
+info:
+  expect: 'class="summary_image"'
+  author: '(?s)<div class="author-content">(.*?)</div>'
+  artist: '(?s)<div class="artist-content">(.*?)</div>'
+  status: '(?s)<h5>\s*الحالة\s*</h5>\s*</div>\s*<div class="summary-content">(.*?)</div>'
+  releaseYear: '(?s)<h5>\s*سنة الإصدار\s*</h5>.*?(\d{4})'
+  genres: '(?s)<div class="genres-content">(.*?)</div>'
+  summary: '(?s)<div class="manga-excerpt summary__content[^"]*">(.*?)<div class="c-content-readmore">'
+  cover: '(?s)<div class="summary_image">.*?data-src="([^"]+)"'
+
+pages:
+  expect: 'wp-manga-chapter-img'
+  images:
+    each: '<img[^>]*?data-src="\s*(?<url>[^"\s]+)\s*"[^>]*class="wp-manga-chapter-img'

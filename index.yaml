@@ -14,3 +14,7 @@ sources:
     name: MangaTime
     version: 3.0
     files: [mangatime.yaml, mangatime.lua, mangatime.png]
+  - id: 3asq
+    name: 3asq
+    version: 3.0
+    files: [3asq.yaml, 3asq.lua, 3asq.png]

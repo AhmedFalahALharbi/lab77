@@ -1,0 +1,3 @@
+# MangaDar (mangadar.com): an arabic site, its api (json, wordpress), all of it in mangadar.lua.
+name: MangaDar
+baseUrl: https://mangadar.com/wp-json/mangadar/v1

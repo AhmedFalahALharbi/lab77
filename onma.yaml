@@ -1,0 +1,31 @@
+# Onma (onma.me): an arabic site, plain html. The labels of the info are arabic. The images are lazy loaded
+# (data-src, the url between spaces).
+name: Onma
+baseUrl: https://onma.me
+
+list:
+  url: /manga-list?page={page}
+  pageSize: 18
+  estimatedPages: 15
+  mangas:
+    each: '<a href="(?<url>https://onma\.me/manga/[^"/]+)" class="chart-title"><strong>(?<title>.*?)</strong></a>'
+
+info:
+  expect: '<ul class="chapters">'
+  author: '(?s)<h3>المؤلف : <div class="text">(.*?)</div></h3>'
+  artist: '(?s)<h3>الرسام : <div class="text">(.*?)</div></h3>'
+  status: '(?s)<h3>الحالة : <div class="text">(.*?)</div></h3>'
+  releaseYear: '<h3>تاريخ الإصدار : <div class="text">\s*(\d{4})'
+  genres: '(?s)<h3>التصنيفات : <div class="text">(.*?)</div></h3>'
+  summary: '(?s)<div class="managa-summary">\s*(?:<br/>\s*<div class="col-sm-12"\s*>\s*)?<div class="well">\s*<h5>[^<]*</h5>(.*?)</div>'
+  cover: '<img\s+width="100%"\s+class="img-responsive" src=''([^'']*)'''
+  chapters:
+    within: ['<ul class="chapters">', '</ul>']
+    each: '<h5 class="chapter-title-rtl">\s*<a href="(?<url>[^"]*)">(?<title>[^<]*)</a>'
+    order: newestFirst
+
+pages:
+  expect: '<div id="all"'
+  images:
+    within: ['<div id="all"', '</div>']
+    each: 'data-src=''\s*(?<url>[^''\s]+)\s*'''

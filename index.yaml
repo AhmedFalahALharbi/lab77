@@ -1,0 +1,16 @@
+libraries:
+  - id: common
+    version: 3.0
+sources:
+  - id: onma
+    name: Onma
+    version: 3.0
+    files: [onma.yaml, onma.png]
+  - id: mangadar
+    name: MangaDar
+    version: 3.0
+    files: [mangadar.yaml, mangadar.lua, mangadar.png]
+  - id: mangatime
+    name: MangaTime
+    version: 3.0
+    files: [mangatime.yaml, mangatime.lua, mangatime.png]

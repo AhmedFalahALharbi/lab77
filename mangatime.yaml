@@ -1,0 +1,4 @@
+# MangaTime (mangatime.org): an arabic site. The list is its sitemap of the series, the rest its api (tRPC, json),
+# all of it in mangatime.lua.
+name: MangaTime
+baseUrl: https://mangatime.org

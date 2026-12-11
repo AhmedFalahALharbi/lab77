@@ -1,18 +1,18 @@
 libraries:
   - id: common
-    version: 3.1
+    version: 3.2
 sources:
   - id: onma
     name: Onma
-    version: 3.1
+    version: 3.2
     files: [onma.yaml, onma.png]
   - id: mangadar
     name: MangaDar
-    version: 3.1
+    version: 3.2
     files: [mangadar.yaml, mangadar.lua, mangadar.png]
   - id: mangatime
     name: MangaTime
-    version: 3.1
+    version: 3.2
     files: [mangatime.yaml, mangatime.lua, mangatime.png]
   - id: 3asq
     name: 3asq
